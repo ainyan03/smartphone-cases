@@ -22,10 +22,10 @@ The camera guard and the MagSafe holder are separate parts, placed on the same p
 | `stl/galaxy-z-fold7-<part>.stl` | Each part as STL |
 
 ## Printing
-- Tested on a Bambu Lab P1S with PLA, default slicer settings (0.20 mm Standard).
-- About 78 min and 24 g of PLA.
-- Use 0.20 mm layers. The clips that hold the phone are shaped for them; with 0.08 mm layers (Extra Fine) the case was loose on the phone.
-- PETG also works.
+- **Print with 0.08 mm layers (0.08mm Extra Fine).** From v1.7 the hinge pins, their bearings and the speaker-hole bump are sized to 0.08 mm layers; v1.7 has not been tested with 0.20 mm layers. The Bambu Studio project is already set to 0.08mm Extra Fine; with other slicers, choose a 0.08 mm layer profile.
+- Tested on a Bambu Lab P1S with PLA (0.08mm Extra Fine, other settings left at the default).
+- About 2 h 20 min and 24 g of PLA.
+- PETG worked with v1.6 and earlier (0.20 mm layers); it has not been tried with v1.7.
 - TPU is not recommended: it is too soft, so the case bends and comes off the phone while unfolding.
 - Print without changing the layout or settings. The hinge relies on precise gaps between parts; scaling or changing settings may stop it from moving.
 
@@ -36,6 +36,7 @@ The camera guard and the MagSafe holder are separate parts, placed on the same p
   v1.4 changed the case, the hinge cover, the camera guard and the MagSafe holder together (thinner back plate); do not mix them with v1.3 or older parts.
 - `magsafe-holder`: a thin part that fits the MagSafe opening and holds a magnet ring.
   v1.6 moved the MagSafe opening 0.5 mm away from the camera, enlarged the opening (60 mm), the ledge and the holder (63.2 mm), and made the holder flat (1.0 mm). The camera guard is 0.06 mm shorter on the MagSafe side. Use v1.6 parts together; do not mix them with v1.5 or older parts.
+- v1.7 reshaped the hinge for 0.08 mm layers: stronger bearings for the hinge-cover pins (thicker walls and roof, so the layers bond better), pins aligned to the layers, more clearance around the pins and between the links and the hinge cover when fully open (so the hinge turns smoothly and stays open), and a speaker-hole bump shaped for 0.08 mm layers. The camera guard and the MagSafe holder are the same as v1.6 and can be used with a v1.7 case.
 
 ## Using the MagSafe holder
 1. Put a MagSafe magnet ring sticker (about 55 mm OD, 45 mm ID, 0.5 mm thick) or a metal ring into the groove of the holder (the phone side).
@@ -64,10 +65,10 @@ Galaxy Z Fold7 用の全面ケースです。左右のケースとヒンジの�
 | `stl/galaxy-z-fold7-<部品>.stl` | 部品ごとの STL |
 
 ### 印刷
-- Bambu Lab P1S・PLA で確認済み。スライサーの設定は既定のまま (0.20 mm Standard)。
-- 約 78 分・PLA 約 24 g。
-- 積層は 0.20 mm で刷ってください。端末を押さえる爪は 0.20 mm の積層に合わせた形で、0.08 mm (Extra Fine) で刷るとケースが端末に対して緩くなりました。
-- PETG でも使えます。
+- **積層 0.08 mm (0.08mm Extra Fine) で刷ってください。** v1.7 から、ヒンジの軸・軸受けとスピーカー孔の突起の寸法を 0.08 mm の積層に合わせています。v1.7 は 0.20 mm の積層では試していません。Bambu Studio のプロジェクトは 0.08mm Extra Fine に設定済みです。他のスライサーでは 0.08 mm の積層の設定を選んでください。
+- Bambu Lab P1S・PLA で確認済み (0.08mm Extra Fine、ほかの設定は既定のまま)。
+- 約 2 時間 20 分・PLA 約 24 g。
+- PETG は v1.6 以前 (積層 0.20 mm) で使えました。v1.7 では試していません。
 - TPU はお勧めしません。柔らかすぎて、開くときにケースが撓み、端末から外れます。
 - 配置と設定を変えずに刷ってください。ヒンジは部品どうしの隙間を前提にした形なので、拡大縮小・設定の変更で動かなくなることがあります。
 
@@ -78,6 +79,7 @@ Galaxy Z Fold7 用の全面ケースです。左右のケースとヒンジの�
   v1.4 でケース・ヒンジの保護部・カメラガード・MagSafe ホルダーを一緒に変えた (背板を薄くした) ので、v1.3 以前の部品と混ぜないでください。
 - `magsafe-holder`: MagSafe の穴にはめる薄い部品。磁石板を入れて使います。
   v1.6 で、MagSafe の穴をカメラから 0.5 離し、穴 (直径 60)・棚とホルダー (直径 63.2) を大きくし、ホルダーを平らな 1.0 にしました。カメラガードは MagSafe の側の端が 0.06 短くなっています。v1.6 の部品どうしで使い、v1.5 以前の部品と混ぜないでください。
+- v1.7 で、ヒンジを 0.08 mm の積層に合わせました。ヒンジの保護部の軸受けを丈夫に (壁と天井を厚くして層どうしの定着を増やす)、軸を層の境目に合わせ、軸のまわりと全開のリンクと保護部の間の隙間を広げ (回りを滑らかに、全開で戻らないように)、スピーカー孔の突起を 0.08 mm の積層に合わせた形にしました。カメラガードと MagSafe ホルダーは v1.6 と同じで、v1.7 のケースにも使えます。
 
 ### MagSafe ホルダーの使い方
 1. 市販の MagSafe 用の磁石板 (リング状、外径 55・内径 45・厚み 0.5 程度) や金属リングを、ホルダーの溝 (端末の側) に入れます。
